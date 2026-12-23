@@ -1,7 +1,6 @@
    ‌ ‌  ‌ ‌ ‌  ‌ ‌
 
-   ‌ ‌  ‌   ‌ ‌  ‌ ‌ ‌  ‌ ‌ ‌ ‌  ‌ ‌ <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/25SFndZx/images.jpg' border='0' alt='images'></a>
+   ‌ ‌  ‌   ‌ ‌  ‌ ‌ ‌  ‌ ‌ ‌ ‌  ‌ ‌<img width="1500" height="1000" alt="fih" src="https://github.com/user-attachments/assets/553a1ff8-e694-427e-aecb-e42b5d4b91d5" />
 
-
- ‌  ‌  ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌  ‌ ‌ ‌  ‌ ‌  ‌ ‌ ‌ ‌ ‌<a href="https://kadita.atabook.org/" rel="nofollow">ata</a> ‌ ‌  ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌  ‌ ‌ ‌  ‌ ‌  ‌ ‌ ‌  ‌ ‌ ‌  ‌ ‌  ‌ ‌ ‌<a href="https://ineedhelplol.straw.page/" rel="nofollow">ineedhelp</a> ‌  ‌ ‌ ‌ ‌  ‌  ‌ ‌ ‌  ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ <a href="https://kaditasan.straw.page/" rel="nofollow">strawpage</a> ‌ ‌ ‌  ‌ ‌ ‌  ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌  ‌ ‌ ‌  ‌ ‌ ‌
+ ‌  ‌  ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌  ‌ ‌ ‌  ‌ ‌  ‌ ‌  ‌ ‌ ‌  ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌  ‌ ‌ ‌  ‌ ‌ ‌
 
